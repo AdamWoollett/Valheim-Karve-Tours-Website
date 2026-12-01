@@ -19,8 +19,8 @@
 ```
 Valheim-Karve-Tours-Website/
 └─Photos-of-final-product             # Screenshots of the project deployment on Vercel for easy reference
-├    ├─ About_Us.jpg
-├    ├─ Contact_Us.jpg
+├    ├─ About_Us.png
+├    ├─ Contact_Us.png
 ├    ├─ Image_Gallery.png
 ├    ├─ Index.png
 ├    └─ Tours.png
