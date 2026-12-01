@@ -18,7 +18,7 @@
 ## Project structure
 ```
 Valheim-Karve-Tours-Website/
-└─Photos-of-final-product             # Screenshots of the project deployment on Vercel for easy reference
+└─Photos-of-final-product             # Screenshots of the pages of the website for easy reference.
 ├    ├─ About_Us.png
 ├    ├─ Contact_Us.png
 ├    ├─ Image_Gallery.png
