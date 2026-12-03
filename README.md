@@ -18,28 +18,8 @@
 ## Project structure
 ```
 Valheim-Karve-Tours-Website/
-└─Photos-of-final-product             # Screenshots of the pages of the website for easy reference.
-├    ├─ About_Us.png
-├    ├─ Contact_Us.png
-├    ├─ Image_Gallery.png
-├    ├─ Index.png
-├    └─ Tours.png
+└─Photos-of-final-product/             # Screenshots of the pages of the website for easy reference.
 └─Images/                              # Images used in the design of the website.
-├    ├─ 4 of us trimmed 3.png
-├    ├─ Black Forest.png
-├    ├─ Boat 1.png
-├    ├─ Boat 2.jpeg
-├    ├─ Boat 3.jpeg
-├    ├─ Boat 4.jpeg
-├    ├─ Boat 5.jpg
-├    ├─ Boat 6.jpg
-├    ├─ Boat 7.jpg
-├    ├─ Horizontal stone wall 1.png
-├    ├─ Mountains 2.jpg
-├    ├─ Night Time 3.jpg
-├    ├─ Plains Trimmed 4.png
-├    ├─ Vertical wall 1.png
-├    └─ Vertical wall 2.png
 ├─ About.html                          # About Us page.
 ├─ ContactUs.html                      # Contact Us page.
 ├─ ImageGallery.html                   # Image Gallery page.
